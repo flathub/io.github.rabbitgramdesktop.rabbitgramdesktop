@@ -345,5 +345,9 @@ modules:
       - type: git
         url: https://github.com/rabbitgramdesktop/rabbitgramdesktop.git
         commit: 1f50cfc688abccaabd9111744b0737ec05df1c30
+      - widget_helper_rust.yml
+      - type: shell
+        commands:
+          - mkdir -p .cargo && cp cargo/config .cargo/config.toml
     cleanup:
       - /share/icons/hicolor/512x512@2
