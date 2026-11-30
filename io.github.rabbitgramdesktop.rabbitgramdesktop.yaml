@@ -247,7 +247,7 @@ modules:
         sha256: 98ff4f44bac6ec3e1e62ee2a4316ae0e3d15badb015d753cc0268a20db52f165
       - type: git
         url: https://github.com/desktop-app/patches.git
-        commit: 69f23a834024d6064da209076151393582b3c966
+        commit: 8a28b8433af70771c3d101c776ad837a94bd47ec
         dest: patches
       - type: shell
         commands:
@@ -265,7 +265,7 @@ modules:
     sources:
       - type: git
         url: https://github.com/desktop-app/tg_owt.git
-        commit: 642ddb107b42da7c8d152401b71cd429475e5266
+        commit: a9d098a8f126dff818889d56f4241d7d2aaac9c1
     cleanup:
       - '*'
 
@@ -319,7 +319,7 @@ modules:
           - bindgen/cpp/Cargo.lock
       - type: git
         url: https://github.com/desktop-app/patches.git
-        commit: 69f23a834024d6064da209076151393582b3c966
+        commit: 8a28b8433af70771c3d101c776ad837a94bd47ec
         dest: patches
       - type: shell
         commands:
